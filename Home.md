@@ -3,7 +3,7 @@ Welcome to the UOC_Practica1_WebScrapping wiki!
 Componente: Rodrigo Minguito Linaje
 
 Ficheros:
-* Respuestas.pdf: Fichero con las respuestas a las preguntas planteadas en el enunciado.
+* Respuestas.doc: Fichero con las respuestas a las preguntas planteadas en el enunciado.
 * index2.csv: Fichero con los resultados de la extracción de datos
 * src: Directorio con el código fuente.
 * * scrapper.py: Ejecutable principal
